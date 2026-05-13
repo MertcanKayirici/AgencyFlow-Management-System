@@ -338,7 +338,7 @@ The project contains advanced SQL testing scenarios.
 ## 1. Clone Repository
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/MertcanKayirici/AgencyFlow-Management-System
 ```
 
 ---
