@@ -1,5 +1,17 @@
 # AgencyFlow Management System
 
+![MYSQL](https://img.shields.io/badge/MYSQL-DATABASE-blue?style=for-the-badge)
+![SQL](https://img.shields.io/badge/SQL-ADVANCED-black?style=for-the-badge)
+![ARCHITECTURE](https://img.shields.io/badge/ENTERPRISE-ARCHITECTURE-darkblue?style=for-the-badge)
+
+![MIGRATIONS](https://img.shields.io/badge/MIGRATIONS-VERSIONING-darkgreen?style=for-the-badge)
+![INDEXING](https://img.shields.io/badge/PERFORMANCE-INDEXING-orange?style=for-the-badge)
+
+![TRIGGERS](https://img.shields.io/badge/TRIGGERS-AUTOMATION-red?style=for-the-badge)
+![PROCEDURES](https://img.shields.io/badge/STORED-PROCEDURES-darkred?style=for-the-badge)
+
+![TESTING](https://img.shields.io/badge/TESTING-CONCURRENCY-purple?style=for-the-badge)
+
 Enterprise-inspired advanced MySQL database architecture project designed for workflow management, financial operations, auditing, reporting, and high-performance relational systems.
 
 This project focuses on building a production-style database architecture using modular SQL design, migrations, advanced indexing strategies, transaction safety, concurrency testing, and enterprise-level database engineering concepts.
@@ -57,6 +69,17 @@ Invoice → Payment → Ledger Transaction → Ledger Entry → Account Balance
 The project follows a structured database lifecycle architecture including migrations, schema management, constraints, indexing, procedures, triggers, testing, and deployment preparation.
 
 ---
+
+## Quick Highlights
+
+- Enterprise-inspired modular database architecture
+- Advanced migration-based SQL structure
+- Financial & workflow management subsystems
+- Concurrency and rollback testing
+- Trigger-based automation
+- Performance optimization and indexing
+
+--
 
 # Overview
 
